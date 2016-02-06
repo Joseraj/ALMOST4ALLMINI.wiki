@@ -19,3 +19,5 @@ Only input pin and GND need to be wired.
 You can use internal pull-ups on software or you can solder external pull-ups with high value to reduce power.
 
 It works with any potential free contact.
+
+[Wiki Home](../wiki/)
