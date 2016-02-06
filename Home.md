@@ -18,32 +18,53 @@ There is the posibility of using some SMD resistors, capcitors and ICs. All of t
 [Power](http://www.mysensors.org/)
 
 Sensors and software:
+
 [Door, Window and Push-button Sensor](../wiki/Door,-Window-and-Push-button-Sensor/)
 
 [Distance Sensor](http://www.mysensors.org/)
 
 [Real Time Clock Module, LCD Display and Controller Time](http://www.mysensors.org/)
+
 [Dust Level Sensor](http://www.mysensors.org/)
+
 [Gas Sensor](http://www.mysensors.org/)
+
 [Humidity Sensor](http://www.mysensors.org/)
+
 [Infrared Sender and Receiver](http://www.mysensors.org/)
+
 [Light Sensor](http://www.mysensors.org/)
+
 [Moisture Sensor](http://www.mysensors.org/)
+
 [Motion Sensor](http://www.mysensors.org/)
+
 [Pressure Sensor](http://www.mysensors.org/)
+
 [Parking Sensor](http://www.mysensors.org/)
+
 [Power Meter Pulse Sensor](http://www.mysensors.org/)
+
 [Water Meter Pulse Sensor](http://www.mysensors.org/)
+
 [Rain Gauge](http://www.mysensors.org/)
+
 [Relay Actuator](http://www.mysensors.org/)
+
 [RFID Lock Sensor](http://www.mysensors.org/)
+
 [Secret Knock Sensor](http://www.mysensors.org/)
+
 [Servo Control Actuator](http://www.mysensors.org/)
+
 [Temperature Sensor](http://www.mysensors.org/)
+
 [UV Sensor](http://www.mysensors.org/)
 
 Extras:
+
 [Temperature Sensor (NTC)](http://www.mysensors.org/)
+
 [Light Sensor (LDR)](http://www.mysensors.org/)
 
 
