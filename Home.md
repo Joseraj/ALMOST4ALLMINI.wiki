@@ -18,7 +18,7 @@ There is the posibility of using some SMD resistors, capcitors and ICs. All of t
 [Power](http://www.mysensors.org/)
 
 Sensors and software:
-[Door, Window and Push-button Sensor](http://www.mysensors.org/)
+[Door, Window and Push-button Sensor](../Door,-Window-and-Push-button-Sensor)
 [Distance Sensor](http://www.mysensors.org/)
 [Real Time Clock Module, LCD Display and Controller Time](http://www.mysensors.org/)
 [Dust Level Sensor](http://www.mysensors.org/)
