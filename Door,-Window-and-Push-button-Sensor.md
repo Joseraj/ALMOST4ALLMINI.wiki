@@ -4,8 +4,6 @@ Based on [Mysensors example](http://www.mysensors.org/build/binary)
 
 This should be used with interrupts, in particular if the node is [battery powered](http://www.mysensors.org/build/battery) and you use sleep mode.
 
-Compatibility:
-
 Input pin | Connector | notes | Pull-up
 ------------ | ------------- | ------------- | -------------
 D2 | JP5 | if not used by a RFM69 Radio | R2
