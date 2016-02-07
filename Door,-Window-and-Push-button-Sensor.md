@@ -18,6 +18,11 @@ You can use internal pull-ups on software or you can solder external pull-ups wi
 
 It works with any potential free contact.
 
+**Power supply:**
+- [x] Battery
+- [x] 3.3V
+- [o] 5V
+
 **To Do:**
 - [ ] Arduino sketch
 - [ ] Test
