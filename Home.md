@@ -23,7 +23,7 @@ Sensors and software:
 
 [Distance Sensor](../wiki/Distance-Sensor)
 
-[Real Time Clock Module, LCD Display and Controller Time](http://www.mysensors.org/)
+[Real Time Clock Module, LCD Display and Controller Time](../wiki/Real-Time-Clock-Module,-LCD-Display-and-Controller-Time)
 
 [Dust Level Sensor](http://www.mysensors.org/)
 
