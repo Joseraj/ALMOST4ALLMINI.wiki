@@ -15,14 +15,14 @@ A.E. : Rg = 2K, Rs = 1K.
 There is no place in the board for this resistors.
 
 Compatibility:
-This set-up is NOT compatible with any I2C device on the same node.
+This set-up is **NOT** compatible with any I2C device on the same node.
 
 Input pin | Connector | notes 
 ------------ | ------------- | -------------
 A4 | JP15 | TRIGGER 
 A5 | JP15 | ECHO,   Rg and Rs needed.  
 
-To Do:
+**To Do:**
 - [ ] Arduino sketch
 - [ ] Test
 
