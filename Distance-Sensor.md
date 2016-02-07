@@ -22,6 +22,11 @@ Input pin | Connector | notes
 A4 | JP15 | TRIGGER 
 A5 | JP15 | ECHO,   Rg and Rs needed.  
 
+**Power supply:**
+- [ ] Battery
+- [ ] 3.3V
+- [x] 5V
+
 **To Do:**
 - [ ] Arduino sketch
 - [ ] Test
