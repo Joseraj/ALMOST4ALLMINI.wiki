@@ -23,7 +23,8 @@ A4 | JP15 | TRIGGER
 A5 | JP15 | ECHO,   Rg and Rs needed.  
 
 To Do:
-Arduino sketch
-Test
+- [ ] Arduino sketch
+- [ ] Test
+
 
 [Wiki Home](../wiki/)
