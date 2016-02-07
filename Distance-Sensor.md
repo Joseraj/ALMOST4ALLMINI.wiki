@@ -15,7 +15,7 @@ A.E. : Rg = 2K, Rs = 1K.
 There is no place in the board for this resistors.
 
 Compatibility:
-This set-up is incompatible with any SPI device on the same node.
+This set-up is NOT compatible with any I2C device on the same node.
 
 Input pin | Connector | notes 
 ------------ | ------------- | -------------
