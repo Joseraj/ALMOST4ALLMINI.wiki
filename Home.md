@@ -21,7 +21,7 @@ Sensors and software:
 
 [Door, Window and Push-button Sensor](../wiki/Door,-Window-and-Push-button-Sensor/)
 
-[Distance Sensor](http://www.mysensors.org/)
+[Distance Sensor](../wiki/Distance-Sensor)
 
 [Real Time Clock Module, LCD Display and Controller Time](http://www.mysensors.org/)
 
