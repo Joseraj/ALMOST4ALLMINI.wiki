@@ -21,7 +21,7 @@ It works with any potential free contact.
 **Power supply:**
 - [x] Battery
 - [x] 3.3V
-- [o] 5V
+- [x] 5V
 
 **To Do:**
 - [ ] Arduino sketch
