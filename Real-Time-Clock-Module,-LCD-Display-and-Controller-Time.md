@@ -25,6 +25,10 @@ SDA | JP15 | 5V LCDs with 3.3V logic or logic level shifter
 
 There is no place for pull-up resistors for the I2C. all the modules I know have their own pull-ups. Adding pull-ups in that case can only increase the power consumption.
 
+**Power supply:**
+- [x] Battery (without the LCD, only RTC)
+- [x] 3.3V (3.3V LCDs)
+- [x] 5V (5V LCDs with 3.3V logic or logic level shifter)
 
 **To Do:**
 - [ ] Arduino sketch
