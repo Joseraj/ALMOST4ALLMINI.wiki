@@ -25,7 +25,7 @@ Sensors and software:
 
 [Real Time Clock Module, LCD Display and Controller Time](../wiki/Real-Time-Clock-Module,-LCD-Display-and-Controller-Time)
 
-[Dust Level Sensor](http://www.mysensors.org/)
+[Dust Level Sensor](../wiki/Dust-Level-Sensor)
 
 [Gas Sensor](http://www.mysensors.org/)
 
