@@ -20,9 +20,9 @@ Input pin | Connector | notes
 ------------ | ------------- | -------------
 SCL | JP14 | RTC module and 3.3V LCDs.
 SDA | JP14 | RTC module and 3.3V LCDs.
-SCL | JP15 | 5V LCDs 
-SDA | JP15 | 5V LCDs
+SCL | JP15 | 5V LCDs with 3.3V logic or logic level shifter
+SDA | JP15 | 5V LCDs with 3.3V logic or logic level shifter
 
-There is no place for pull-up resistors for the I2C. all the modules I know have their own pull-ups. Adding pull-ups in this case can only increase the power consumption.
+There is no place for pull-up resistors for the I2C. all the modules I know have their own pull-ups. Adding pull-ups in that case can only increase the power consumption.
 
 [Wiki Home](../wiki/)
