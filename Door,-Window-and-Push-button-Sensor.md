@@ -18,4 +18,9 @@ You can use internal pull-ups on software or you can solder external pull-ups wi
 
 It works with any potential free contact.
 
+
+To Do:
+- [ ] Arduino sketch
+- [ ] Test
+
 [Wiki Home](../wiki/)
