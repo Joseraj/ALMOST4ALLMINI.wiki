@@ -29,7 +29,7 @@ Sensors and software:
 
 [Gas Sensor](../wiki/Gas-Sensor)
 
-[Humidity Sensor](http://www.mysensors.org/)
+[Humidity Sensor](../wiki/Humidity-Sensor)
 
 [Infrared Sender and Receiver](http://www.mysensors.org/)
 
