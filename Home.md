@@ -27,7 +27,7 @@ Sensors and software:
 
 [Dust Level Sensor](../wiki/Dust-Level-Sensor)
 
-[Gas Sensor](http://www.mysensors.org/)
+[Gas Sensor](../wiki/Gas-Sensor)
 
 [Humidity Sensor](http://www.mysensors.org/)
 
