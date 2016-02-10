@@ -8,7 +8,7 @@ If some sensor requires exactly 3.3V, or you want to fully drain a battery, you 
 
 Connect the battery on JP2.
 
-You need [this](http://s.click.aliexpress.com/e/mubqbiAMF) on JP3 and C2 to filter its output.
+You need [this Step UP booster](http://s.click.aliexpress.com/e/mubqbiAMF) on JP3 and C2 to filter its output.
 
 In this configuration you can monitor the battery voltage on analog input A2 if you solder R1 and R9.
 
