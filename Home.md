@@ -31,7 +31,7 @@ Sensors and software:
 
 [Humidity Sensor](../wiki/Humidity-Sensor)
 
-[Infrared Sender and Receiver](http://www.mysensors.org/)
+[Infrared Sender and Receiver](../wiki/Infrared-Sender-and-Receiver)
 
 [Light Sensor](http://www.mysensors.org/)
 
