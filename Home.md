@@ -35,7 +35,7 @@ Sensors and software:
 
 [Light Sensor](../wiki/Light-Sensor)
 
-[Moisture Sensor](http://www.mysensors.org/)
+[Moisture Sensor](../wiki/Moisture-Sensor)
 
 [Motion Sensor](http://www.mysensors.org/)
 
