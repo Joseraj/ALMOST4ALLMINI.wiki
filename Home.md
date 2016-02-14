@@ -37,32 +37,32 @@ Sensors and software:
 
 [Moisture Sensor](../wiki/Moisture-Sensor)
 
-[Motion Sensor](http://www.mysensors.org/)
+[Motion Sensor](../wiki/Motion-Sensor)
 
-[Pressure Sensor](http://www.mysensors.org/)
+[Pressure Sensor](../wiki/)
 
-[Parking Sensor](http://www.mysensors.org/)
+[Parking Sensor](../wiki/)
 
-[Power Meter Pulse Sensor](http://www.mysensors.org/)
+[Power Meter Pulse Sensor](../wiki/)
 
-[Water Meter Pulse Sensor](http://www.mysensors.org/)
+[Water Meter Pulse Sensor](../wiki/)
 
-[Rain Gauge](http://www.mysensors.org/)
+[Rain Gauge](../wiki/)
 
-[Relay Actuator](http://www.mysensors.org/)
+[Relay Actuator](../wiki/)
 
-[RFID Lock Sensor](http://www.mysensors.org/)
+[RFID Lock Sensor](../wiki/)
 
-[Secret Knock Sensor](http://www.mysensors.org/)
+[Secret Knock Sensor](../wiki/)
 
-[Servo Control Actuator](http://www.mysensors.org/)
+[Servo Control Actuator](../wiki/)
 
-[Temperature Sensor](http://www.mysensors.org/)
+[Temperature Sensor](../wiki/)
 
-[UV Sensor](http://www.mysensors.org/)
+[UV Sensor](../wiki/)
 
 Extras:
 
-[Temperature Sensor (NTC)](http://www.mysensors.org/)
+[Temperature Sensor (NTC)](../wiki/)
 
-[Light Sensor (LDR)](http://www.mysensors.org/)
+[Light Sensor (LDR)](../wiki/)
