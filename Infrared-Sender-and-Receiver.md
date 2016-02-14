@@ -10,7 +10,7 @@ The receiver shouldn’t have problems at 3.3V, The sender needs a lot of curren
 
 Pin | Connector | notes | Resistor
 ------------ | ------------- | ------------- | -------------
-D3 | JP5 | Sender, Only works on D3 | R15
+D3 | JP5 | Sender, Only works on D3 (uses Timer2)| R15
 D5 | JP8 | Receiver | R8
 
 Receiver can be used on different pin with a pull-down resistor.
