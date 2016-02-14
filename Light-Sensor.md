@@ -12,7 +12,7 @@ It will give you a light level, not a precise measure, but it is useful to detec
 Input pin | Connector | notes
 ------------ | ------------- | -------------
 A1 | JP9 | Without R11 (Not needed)
-D7 | JP9 | Trigger, settable on sensor by potentiometer (Optional)
+D7 | JP9 | Trigger, settable on sensor by potentiometer (Optional, not sleep)
 
 
 Measuring [lux](https://en.wikipedia.org/wiki/Lux)
