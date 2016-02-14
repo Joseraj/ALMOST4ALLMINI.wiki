@@ -1,8 +1,8 @@
 # Light Sensor
 
-Based on [Mysensors example](Light Sensor)
+Based on [Mysensors example](http://www.mysensors.org/build/light)
 
-Detecting light (See Power Meter Pulse Sensor)
+Detecting light (See [Moisture Sensor](../wiki/Moisture-Sensor))
 
 Measuring light level (with LM393)
 
