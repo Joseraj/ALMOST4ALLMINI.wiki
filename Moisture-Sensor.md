@@ -1,6 +1,6 @@
 # Moisture Sensor
 
-Based on [Mysensors example](http://www.mysensors.org/build/light)
+Based on [Mysensors example](http://www.mysensors.org/build/moisture)
 
 Measuring Moisture (See [Light Sensor](../wiki/Light-Sensor))
 
