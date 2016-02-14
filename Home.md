@@ -39,7 +39,7 @@ Sensors and software:
 
 [Motion Sensor](../wiki/Motion-Sensor)
 
-[Pressure Sensor](../wiki/)
+[Pressure Sensor](../wiki/Pressure-Sensor)
 
 [Parking Sensor](../wiki/)
 
