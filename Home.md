@@ -33,7 +33,7 @@ Sensors and software:
 
 [Infrared Sender and Receiver](../wiki/Infrared-Sender-and-Receiver)
 
-[Light Sensor](http://www.mysensors.org/)
+[Light Sensor](../wiki/Light-Sensor)
 
 [Moisture Sensor](http://www.mysensors.org/)
 
