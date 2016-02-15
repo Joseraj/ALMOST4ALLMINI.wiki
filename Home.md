@@ -41,11 +41,9 @@ Sensors and software:
 
 [Pressure Sensor](../wiki/Pressure-Sensor)
 
-[Parking Sensor](../wiki/)
-
 [Power Meter Pulse Sensor](../wiki/Power-Meter-Pulse-Sensor)
 
-[Water Meter Pulse Sensor](../wiki/)
+[Water Meter Pulse Sensor](../wiki/Water-Meter-Pulse-Sensor)
 
 [Rain Gauge](../wiki/)
 
