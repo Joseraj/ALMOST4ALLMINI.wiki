@@ -43,7 +43,7 @@ Sensors and software:
 
 [Parking Sensor](../wiki/)
 
-[Power Meter Pulse Sensor](../wiki/)
+[Power Meter Pulse Sensor](../wiki/Power-Meter-Pulse-Sensor)
 
 [Water Meter Pulse Sensor](../wiki/)
 
