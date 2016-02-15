@@ -45,7 +45,7 @@ Sensors and software:
 
 [Water Meter Pulse Sensor](../wiki/Water-Meter-Pulse-Sensor)
 
-[Rain Gauge](../wiki/)
+[Rain Gauge](../wiki/Rain-Gauge)
 
 [Relay Actuator](../wiki/)
 
