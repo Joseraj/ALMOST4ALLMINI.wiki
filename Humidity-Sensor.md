@@ -9,7 +9,7 @@ If you have the module with PCB you don’t need this resistor.
 
 Input pin | Connector
 ------------ | -------------
-D4 | JP4
+D4 | JP6
 
 The library included with Mysensors has a sampling period coded on it.
 This is important for battery powered nodes because during that time the CPU consume precious mA.
