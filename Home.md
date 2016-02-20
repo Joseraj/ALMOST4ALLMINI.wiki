@@ -51,7 +51,7 @@ Sensors and software:
 
 [RFID Lock Sensor](../wiki/RFID-Lock-Sensor)
 
-[Secret Knock Sensor](../wiki/)
+[Secret Knock Sensor](../wiki/Secret-Knock-Sensor)
 
 [Servo Control Actuator](../wiki/)
 
