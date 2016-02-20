@@ -53,7 +53,7 @@ Sensors and software:
 
 [Secret Knock Sensor](../wiki/Secret-Knock-Sensor)
 
-[Servo Control Actuator](../wiki/)
+[Servo Control Actuator](../wiki/Servo-Control-Actuator)
 
 [Temperature Sensor](../wiki/)
 
