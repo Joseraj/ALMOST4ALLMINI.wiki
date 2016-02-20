@@ -55,7 +55,7 @@ Sensors and software:
 
 [Servo Control Actuator](../wiki/Servo-Control-Actuator)
 
-[Temperature Sensor](../wiki/)
+[Temperature Sensor](../wiki/Temperature-Sensor)
 
 [UV Sensor](../wiki/)
 
