@@ -47,7 +47,7 @@ Sensors and software:
 
 [Rain Gauge](../wiki/Rain-Gauge)
 
-[Relay Actuator](../wiki/)
+[Relay Actuator](../wiki/Relay-Actuator)
 
 [RFID Lock Sensor](../wiki/)
 
