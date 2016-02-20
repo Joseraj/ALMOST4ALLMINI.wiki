@@ -57,7 +57,7 @@ Sensors and software:
 
 [Temperature Sensor](../wiki/Temperature-Sensor)
 
-[UV Sensor](../wiki/)
+[UV Sensor](../wiki/UV-Sensor)
 
 Extras:
 
