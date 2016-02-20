@@ -49,7 +49,7 @@ Sensors and software:
 
 [Relay Actuator](../wiki/Relay-Actuator)
 
-[RFID Lock Sensor](../wiki/)
+[RFID Lock Sensor](../wiki/RFID-Lock-Sensor)
 
 [Secret Knock Sensor](../wiki/)
 
