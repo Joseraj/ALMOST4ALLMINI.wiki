@@ -6,7 +6,7 @@ Sensor is 3.3V compatible but relay must work with 5V.
 If you don’t have the relay in this node, the 3.3V should be enough.
 
 Input pin | Connector | Notes
------------- | -------------
+------------ | ------------- | -------------
 SCL | JP14 | RFID with 3.3V
 SDA | JP14 | RFID with 3.3V
 A6 | JP11 | Relay on Example sketch 
