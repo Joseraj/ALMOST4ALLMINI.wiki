@@ -6,7 +6,7 @@ This example works with 3.3V, but if you use the relay or solenoid you’ll need
 If you don’t have the relay in this node, the 3.3V should be enough.
 
 Input pin | Connector | Notes
------------- | -------------
+------------ | ------------- | -------------
 D3 | JP5 | Pushbutton
 D6 | JP7 | LED, at 3.3V needs a series resistor R7 about 150ohm
 D7 | JP9 | Sound sensor
